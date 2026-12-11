@@ -1,0 +1,44 @@
+{
+  "_説明": "実験設定（理論.md 2〜7 節）",
+  "methods": ["RS", "RWS", "DDTS", "DDTS_fs", "DDTS_f3", "DDTS_u2", "NSGA2"],
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "n_init": 10,
+  "n_total": 500,
+  "rng_offset": {
+    "_説明": "乱数の seed = offset + 実験の seed",
+    "repair": 1000,
+    "weight": 2000,
+    "solver": 5000
+  },
+  "surrogate": {
+    "gamma": 0.0,
+    "beta": 0.0,
+    "reg_param": 1.0
+  },
+  "solver": {
+    "_説明": "type: classical（BlockSolver）/ amplify_ae（Fixstars Amplify AE）。scripts/run.py --solver で上書きできる",
+    "type": "classical",
+    "n_restart": 300,
+    "rounds": 12,
+    "max_sweeps": 60,
+    "amplify_ae": {
+      "_説明": "トークンは環境変数 token_env から読む。time_limit_ms は過去コード（qa_common.py）と同じ 6000。penalty_scale は制約ペナルティの重みの倍率（null で Amplify 既定の重み 1 = 過去コードと同じ）",
+      "time_limit_ms": 6000,
+      "penalty_scale": 1.0,
+      "token_env": "AMPLIFY_TOKEN"
+    }
+  },
+  "ddts": {
+    "ideal_scale": 1.1,
+    "double_scale": 2.0,
+    "fixed_ideal": [-3.0, -3.0],
+    "front_k": 3.0
+  },
+  "nsga2": {
+    "pop_size": 10,
+    "p_mut": 0.01
+  },
+  "hv": {
+    "ref_scale": 1.1
+  }
+}

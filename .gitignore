@@ -1,3 +1,17 @@
+# 実行で作られるもの（GitHub には上げない）
+work/
+results*/
+figures*/
+logs*/
+*.tmp
+
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.env
+
+# ---- 以下は GitHub の Python 用テンプレート ----
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

@@ -1,0 +1,7 @@
+# 作成時の Mac（Python 3.13.7）で動いた版
+numpy==2.4.6
+pandas==2.2.3
+matplotlib==3.10.1
+scipy==1.15.2
+amplify==1.5.0
+amplify-bbopt==1.1.0

@@ -1,0 +1,29 @@
+{
+  "_説明": "問題設定（理論.md 1 節）。SUMO のシナリオと信号のビット表現",
+  "sumo_home": "/Library/Frameworks/EclipseSUMO.framework/Versions/1.26.0/EclipseSUMO",
+  "scenario": {
+    "grid_x": 4,
+    "grid_y": 4,
+    "road_length_m": 150,
+    "num_lanes": 1,
+    "edge_speed": 13.89,
+    "sim_duration": 3600,
+    "period_ew": 45,
+    "period_ns": 20
+  },
+  "vehicle": {
+    "length": 5.0,
+    "min_gap": 2.5,
+    "max_speed": 13.89,
+    "accel": 0.8,
+    "decel": 4.5
+  },
+  "signal": {
+    "bits_per_tl": 3,
+    "bit_duration": 30,
+    "yellow_duration": 3
+  },
+  "sumo": {
+    "time_to_teleport": -1
+  }
+}
